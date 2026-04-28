@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
+
+:root {
+  --lhanout-primary: #000000;
+  --lhanout-secondary: #006c4a;
+  --lhanout-bg: #f7f9fb;
+}
+
+body {
+    background-color: var(--lhanout-bg);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Moroccan Tile Pattern */
+.moroccan-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0.03;
+    background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA3wiqYgC7ibj-FJvCiinFN9ftjtQ5nA0A4Rdy75NvUcY9CjhgAPJFWVAG3j4YCzLyEtG29We6DVDCaYXUp4niE3sjA7jlEpkWyU8TCpBYQF8M1N0K7A0ib1lQrSvj1bTJ4SfU2zBkjLy0SLBMVMmz32eSQHvYgDcMHvAIuenZFn1RmoIG70V6SPOCIhhnoPZAeqC1nQ32rDzdtTr66CyTPVPOtJsNjh6h1Pp-Exuplp5NTxQ58y5t8GmP9BanAtVOixfIXrqKLP-44');
+    background-size: 400px;
+    background-repeat: repeat;
+    pointer-events: none;
+}
+
+.lhanout-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(198, 198, 205, 0.4);
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+}
+
+.lhanout-input {
+    height: 48px;
+    background: #f7f9fb;
+    border: 1px solid #c6c6cd;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.lhanout-input:focus {
+    border-color: var(--lhanout-secondary);
+    box-shadow: 0 0 0 1px var(--lhanout-secondary);
+    outline: none;
+}
+
+.lhanout-btn {
+    height: 48px;
+    background: var(--lhanout-primary);
+    color: #ffffff;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: opacity 0.2s;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.lhanout-btn:hover {
+    opacity: 0.9;
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
